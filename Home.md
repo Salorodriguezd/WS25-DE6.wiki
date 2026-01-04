@@ -21,8 +21,8 @@ Predict whether shipments will be delayed by integrating order, shipment, and ro
 
 • Supply Chain Shipment Pricing Data:
 
-https://www.kaggle.com/datasets/divyeshardeshana/supply-chain-shipment-pricingdata
-Kaggle
+[https://www.kaggle.com/datasets/divyeshardeshana/supply-chain-shipment-pricingdata
+Kaggle](https://www.kaggle.com/datasets/divyeshardeshana/supply-chain-shipment-pricing-data?utm_source=chatgpt.com)
 
 • DataCo Supply Chain Dataset:
 
